@@ -1,0 +1,25 @@
+# Run artifacts (these get huge — multi-GB checkpoints, rollouts)
+runs/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Claude Code local state (not the skill itself — skill IS the repo)
+.claude/settings.local.json
+.claude/plans/
+.claude/memory/
+.claude/projects/
